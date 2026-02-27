@@ -1,0 +1,10 @@
+# Output files (generated per-user, not committed)
+alignment-profile.md
+soul-section.md
+
+# OS
+.DS_Store
+
+# Editor
+*.swp
+*~
